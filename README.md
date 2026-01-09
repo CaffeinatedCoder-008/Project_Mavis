@@ -12,7 +12,7 @@ This project is an interactive data analysis tool built with Python and the Pand
 ## Technologies Used
 * **Python:** The core programming language for the project.
 * **Pandas:** Used for data manipulation, cleaning, and analysis.
-* **Matplotlib:** (If applicable) Used for generating visualizations.
+* **Matplotlib:** Used for generating visualizations.
 
 ## Getting Started
 To get a copy of this project up and running on your local machine, follow these simple steps.
@@ -22,4 +22,4 @@ Make sure you have Python installed on your system.
 * [Python 3.13](https://www.python.org/downloads/)
 
 ## Author
-Created by **Anshuman Mishra** and **Rajat Tripathi**. Connect with me on [LinkedIn](https://www.linkedin.com/in/anshumanmishra7/) and [LinkedIn](https://www.linkedin.com/in/rajat-tripathi-3a9a93286).
+Created by **Anshuman Mishra** and **Rajat Tripathi**. Connect with us on [Anshuman](https://www.linkedin.com/in/anshumanmishra7/) and [Rajat](https://www.linkedin.com/in/rajat-tripathi-3a9a93286).
